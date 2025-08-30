@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        caption {
+            color: gray;
+        }
+
+        table {
+            background-color: aliceblue;
+            padding: 1rem;
+        }
+
+        th, td {
+            border-style: 1px solid;
+            border-radius: 1px;
+            border-color: azure;
+        }
+
+        legend {
+            background-color: antiquewhite;
+            text-align: center;
+            border: 2rem;
+            border-radius: 2rem;
+            padding: 1rem;
+            color: black;
+        }
+
+        fieldset {
+            background-color: cadetblue;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <h1>Student Registration Portal</h1>
+    <p>
+        Review the available courses in the table below, then complete the registration form.
+    </p>
+
+    <h2>Available Courses</h2>
+    <table border="1" width="100%">
+        <caption>
+            Computer Science Department Courses - A.Y. 2026
+        </caption>
+        <tr>
+            <th rowspan="2">Course Code</th>
+            <th rowspan="2">Course Name</th>
+            <th colspan="2">Schedule</th>
+        </tr>
+        <tr>
+            <th>Day</th>
+            <th>Time</th>
+        </tr>
+        <tr>
+            <td>CS101</td>
+            <td>Introduction to Programming</td>
+            <td>Monday & Wednesday</td>
+            <td>9:00-10:00 AM</td>
+        </tr>
+            <td>CS102</td>
+            <td>Website Development Basics</td>
+            <td>Tuesday & Thursday</td>
+            <td>10:00-11:00 AM</td>
+        </tr>
+        </tr>
+            <td>CS103</td>
+            <td>Computer Network</td>
+            <td rowspan="2">Friday</td>
+            <td>10:00-11:00 AM</td>
+        </tr>
+        </tr>
+            <td>CS104</td>
+            <td>Database Systems</td>
+            <td>12:00-1:00 PM</td>
+        </tr>
+    </table>
+
+    <br />
+    <br />
+
+    <form action="./submitted.html" method="post">
+        <fieldset>
+            <legend>
+                <h2>Registration Form</h2>
+            </legend>
+            
+            <label for="name">Full Name:</label><br>
+            <input id="name" name="name" type="text" placeholder="Lname, Fname, M.I." required>
+            <br />
+
+            <label for="email">Email Address</label><br>
+            <input type="email" id="email" name="email" placeholder="email@gmail.com" required />
+
+            <br />
+            <br />
+
+            <!-- Radio Button -->
+            <p>Year Level</p>
+            <input type="radio" name="year" id="first" value="1st year" required />
+            <label for="first">1st Year</label><br />
+            <input type="radio" name="year" id="second" value="2nd year" />
+            <label for="second">2st Year</label><br />
+            <input type="radio" name="year" id="second" value="3rd year" />
+            <label for="third">3rd Year</label><br />
+            <input type="radio" name="year" id="fourth" value="4th year" />
+            <label for="fourth">4th Year</label><br />
+
+            <!-- Checkboxes -->
+            <p>Prefered Study Mode: (Optional)</p>
+            <input type="checkbox" id="online" name="mode" value="Onliune" />
+            <label for="online">Online</label><br />
+            <input type="checkbox" id="onsite" name="mode" value="Onsite" />
+            <label for="onsite">Onsite</label><br />
+
+            <!-- Dropdown -->
+            <label for="Course">Select Course:</label>
+            <select name="course" id="course" aria-placeholder="Choose a Course">
+                <option value="CS101">CS0101 - Introduction to Programming</option>
+                <option value="CS102">CS0102 - Web Development Basics</option>
+                <option value="CS103">CS0103 - Computer Network</option>
+                <option value="CS104">CS0104 - Database Systems</option>
+            </select>
+
+            <!-- Textarea -->
+            <br />
+            <br />
+            <label for="comments">Additional Note:</label><br />
+
+            <br />
+            <textarea name="comments" id="comments" rows="4" cols="40" placeholder="Eneter additional requests or notes..."></textarea> 
+
+            <br />
+            <br />
+            <button type="submit">Submit</button>
+            <button type="reset">Clear Form</button>
+        </fieldset>
+    </form>
+</body>
+</html>
